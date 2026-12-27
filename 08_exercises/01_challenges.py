@@ -24,7 +24,19 @@ flip_booleans([]) # returns []
 """
 
 
+
 def flip_booleans(bools):
+    flip_booleans_list=[]
+    if bools!=[]:
+        for i, bool in enumerate(bools):
+           if bools[i]==True:
+               flip_booleans_list.append(False)
+           elif bools[i]== False:
+               flip_booleans_list.append(True) 
+               
+    else:
+        return flip_booleans_list
+    return flip_booleans_list
     pass
 
 

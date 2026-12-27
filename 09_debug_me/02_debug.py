@@ -17,7 +17,13 @@ def access_dictionary(mentor):
         "Kyle": "Battlestar galactica",
         "Chon": "Rick and Morty"
     }
-    return favourite_show.mentor
+    for key, value in favourite_show.items():
+        if mentor==key:
+            result=value
+
+
+
+    return result
 
 
 @run_test

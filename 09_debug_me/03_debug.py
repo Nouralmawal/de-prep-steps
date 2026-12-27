@@ -9,8 +9,10 @@ from test_api.checks import run_test, skip_test, format_err_msg
 
 # Fix the function below to pass the test!
 
-def multiply_by_3():
-    return number * 3
+def multiply_by_3(num):
+    result= 3*num
+    return result
+    
 
 
 @run_test
