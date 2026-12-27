@@ -14,7 +14,24 @@ def is_suspicious(crew_mates):
 
     Pay attention to the behaviour of any with its arguments - comprehensions may be useful here.
     """
+    if crew_mates!=[]:
+        if len(crew_mates)>1:
+            for item in crew_mates:
 
+                for word in item :
+                    if word =="imposter":
+                        return True
+                    else:
+                        return False
+        else:
+            for word in crew_mates:
+                if word =="imposter":
+                    return True
+                else:
+                    return False
+
+    else:
+        return False
     pass
 
 
