@@ -20,6 +20,13 @@ get_even_nums([1, 2, 3]) # returns [2]
 
 def get_even_nums(nums):
     # your code here
+    list_of_even_nums = []
+    for num in nums:
+        if num %2 ==0:
+            list_of_even_nums.append(num)
+    return list_of_even_nums
+
+
     pass
 
 
@@ -63,7 +70,13 @@ get_items_longer_than(['a','bb','ccc'], 4) # returns [];
 
 
 def get_items_longer_than(strs, max_len):
+
     # your code here
+    list_of_longer_strings = []
+    for char in strs:
+        if len(char) > max_len:
+            list_of_longer_strings.append(char)
+    return list_of_longer_strings
     pass
 
 

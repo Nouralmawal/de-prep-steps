@@ -6,7 +6,7 @@ sys.path.append(os.getcwd())
 from test_api.checks import run_test, format_err_msg
 # DO NOT CHANGE CODE ABOVE THIS LINE
 
-def calculate_price_percentage(percentage_changes):
+def calculate_price_percentage(list):
     """
     This function is used by a shop to add percentage increases to the price of an item.
     The function will take a list of price increases/decreases as an argument and return the final price as a percentage of the total.
@@ -16,6 +16,18 @@ def calculate_price_percentage(percentage_changes):
     Use the built-in sum function to work out the modified percentage.
     https://docs.python.org/3/library/functions.html#sum
     """
+    item_price=100
+    total=sum(list)
+    if total !=0:
+        if total>0:
+            final_price=int((1+(total/100))*item_price)
+        elif total<0:
+            total= total*-1
+            final_price=int((1-(total/100))*item_price)
+    else:
+      final_price=100  
+    return final_price
+
 
     pass
 
