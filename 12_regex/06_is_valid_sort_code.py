@@ -23,7 +23,13 @@ def is_valid_sort_code(text):
 
     You should return True if the sort code is valid, and False otherwise
     """
-    pass
+    regex= re.compile(r'\d{2}-\d{2}-\d{2}')
+    find = regex.search(text)
+    if find:
+        return True
+    else:
+        return False
+
 
 
 @run_test

@@ -24,7 +24,10 @@ def extract_code(text):
     You should extract that number from the string and return it as
     an integer
     """
-    pass
+    regex= re.compile(r'\d+')
+    find_number= regex.search(text)
+
+    return  int(find_number.group())
 
 
 @run_test

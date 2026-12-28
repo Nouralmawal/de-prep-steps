@@ -17,7 +17,7 @@ def exact_6_abcs():
     # These characters may only consist of 'a', 'b' or 'c' in any order.
     # You should look up regex anchors for this exercise.
     
-    YOUR_REGEX_HERE = 'x'
+    YOUR_REGEX_HERE = re.compile(r'^[abc]{6}')
     # replace 'x' with an appropriate regular expression pattern
     return re.compile(YOUR_REGEX_HERE)
 
